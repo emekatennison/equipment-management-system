@@ -1,0 +1,18 @@
+# Frontend
+frontend/node_modules
+frontend/build
+frontend/.env
+
+# Backend (Laravel)
+backend/vendor
+backend/.env
+backend/storage/logs
+backend/storage/framework/cache
+backend/storage/framework/sessions
+backend/storage/framework/views
+
+# General
+.DS_Store
+.vscode
+
+
